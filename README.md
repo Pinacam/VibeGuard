@@ -11,7 +11,7 @@ VibeGuard is a prototype that classifies four posed facial expressions on a lapt
 ## Gate 2 submission
 
 - [Gate 2 prototype report (PDF)](docs/VibeGuard_Gate2.pdf)
-- [LaTeX source and bibliography](docs/gate2-source/)
+- [Final presentation (PDF)](docs/VibeGuard_Presentation.pdf)
 
 ## Gate 1 submission
 
@@ -112,7 +112,3 @@ Open each `.ino` in its matching folder with Arduino IDE. Configure credentials 
 - DFPlayer music, lamp light effects and the redesigned watch interface work in informal trials. Camera networking was improved (about 1 to 5-7 frames per second during music playback after the stream changes) but has not been formally tested.
 - Persistent spoken correction remains unfinished.
 - This release was not flashed or hardware-tested during submission preparation. Dependency versions are not locked.
-
-## Rebuilding the report
-
-Compile `docs/gate2-source/main.tex` with a TeX distribution containing `IEEEtran`, TikZ, tabularx, booktabs, amsmath, hyperref and BibTeX (for example, `latexmk -pdf main.tex` from that directory). The submitted PDF uses the actual `IEEEtran` conference class and its two-column layout.
