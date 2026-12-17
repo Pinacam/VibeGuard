@@ -8,10 +8,15 @@ VibeGuard is a prototype that classifies four posed facial expressions on a lapt
 
 [Watch the VibeGuard demo (74 s)](docs/vibeguard_commercial.mp4): the full system working together, with the camera reading the expression and the lamp, music and watch responding.
 
+## Gate 2 submission
+
+- [Gate 2 prototype report (PDF)](docs/VibeGuard_Gate2.pdf)
+- [LaTeX source and bibliography](docs/gate2-source/)
+
 ## Gate 1 submission
 
 - [Gate 1 report — IEEEtran PDF](docs/VibeGuard_Gate1.pdf)
-- [Report LaTeX source](docs/gate1-source/main.tex)
+- [Report LaTeX source](https://github.com/Pinacam/VibeGuard/blob/gate1-v1.0/docs/gate1-source/main.tex)
 - [Original project proposal](docs/VibeGuard.pdf)
 - Tagged submission: [`gate1-v1.0`](https://github.com/Pinacam/VibeGuard/tree/gate1-v1.0)
 
@@ -102,11 +107,12 @@ Open each `.ino` in its matching folder with Arduino IDE. Configure credentials 
 ## Validation and limitations
 
 - The Python `--selftest` passed during submission preparation. It checks synthetic classification and smoothing cases, not real-person accuracy.
-- The report records informal camera/watch/lamp and voice trials. Counted expression, response-time and hold-to-talk acceptance tests remain open.
+- In the Gate 2 single-user test, VibeGuard classified 40/40 expressions correctly. The lamp and music responded within five seconds of the on-screen label change in 40/40 trials. All 10 hold-to-talk checks passed.
+- REQ-VG-08 passed. A fresh GitHub copy ran on a second laptop using the written setup instructions.
 - DFPlayer music, lamp light effects and the redesigned watch interface work in informal trials. Camera networking was improved (about 1 to 5-7 frames per second during music playback after the stream changes) but has not been formally tested.
 - Persistent spoken correction remains unfinished.
 - This release was not flashed or hardware-tested during submission preparation. Dependency versions are not locked.
 
 ## Rebuilding the report
 
-Compile `docs/gate1-source/main.tex` with a TeX distribution containing `IEEEtran`, TikZ, tabularx and hyperref (for example, `latexmk -pdf main.tex` from that directory). The submitted PDF uses the actual `IEEEtran` conference class and its two-column layout.
+Compile `docs/gate2-source/main.tex` with a TeX distribution containing `IEEEtran`, TikZ, tabularx, booktabs, amsmath, hyperref and BibTeX (for example, `latexmk -pdf main.tex` from that directory). The submitted PDF uses the actual `IEEEtran` conference class and its two-column layout.
